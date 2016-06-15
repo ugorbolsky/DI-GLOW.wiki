@@ -9,20 +9,23 @@ This week I took a deeper dive into the base assumptions of the project (more ab
 There is a certain lag in the reporting of installed capacity, which is why 2015 is showing a decline, so we will focus on 2000-2014 where data are more comprehensive. In monthly installed capacity, we see irregular spikes in installed capacity, and once we look into that in more detail- it turns out they reflect large one-time installations in different states. 
 
 [[https://github.com/ugorbolsky/DI-GLOW/blob/master/Top%2010%20states.png]]
-[[New capacity, by state](https://github.com/ugorbolsky/DI-GLOW/blob/master/New_solar_by_state.png]]
+[[https://github.com/ugorbolsky/DI-GLOW/blob/master/New_solar_by_state.png]]
 
 The next two map help us visualize the data. On the  below maps the solar PV capacity growth over the past 15 years. The base layer of the map shows the average energy price for electricity in that states over the same period of time. It is clear that high prices and PV capacity growth is correlated.
 
 Growth of Solar PV capacity 2000 - 2016
 
-<iframe width="100%" height="520" frameborder="0" src="https://ugor03.cartodb.com/viz/da916dda-30fb-11e6-8a53-0e31c9be1b51/embed_map" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>
+`<iframe width="100%" height="520" frameborder="0" src="https://ugor03.cartodb.com/viz/da916dda-30fb-11e6-8a53-0e31c9be1b51/embed_map" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>`
 
 Solar Power Density Map 2016
 
-<iframe width="100%" height="520" frameborder="0" src="https://ugor03.cartodb.com/viz/2dd0aca2-3289-11e6-a380-0ecfd53eb7d3/embed_map" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>
-<p>A surprise factor is that the most robust solar markets are only marginally correlated with areas of the highest solar radiation in the USA - see the propensity of solar in states like New York, Connecticut and Illinois! Even more surprising - growth of solar in states with both low solar radiation and low utility prices - such as Montana, Wyoming, Idaho and Washington.</p>
-<img src="http://www.nrel.gov/gis/images/eere_pv/national_photovoltaic_2012-01.jpg" alt="USA Solar Radiation map" style="width:7920px;height:612px;">
-<p>I hypothesize that there are three domains that determine the variability of solar market growth.</p>
+`<iframe width="100%" height="520" frameborder="0" src="https://ugor03.cartodb.com/viz/2dd0aca2-3289-11e6-a380-0ecfd53eb7d3/embed_map" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>`
+
+A surprise factor is that the most robust solar markets are only marginally correlated with areas of the highest solar radiation in the USA - see the propensity of solar in states like New York, Connecticut and Illinois! Even more surprising - growth of solar in states with both low solar radiation and low utility prices - such as Montana, Wyoming, Idaho and Washington.
+
+![Solar Radiation Map](http://www.nrel.gov/gis/images/eere_pv/national_photovoltaic_2012-01.jpg)
+
+I hypothesize that there are three domains that determine the variability of solar market growth.
 
 [[https://github.com/ugorbolsky/DI-GLOW/blob/master/Data%20for%20machine%20learning.png]]
 
