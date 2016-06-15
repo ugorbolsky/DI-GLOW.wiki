@@ -14,7 +14,7 @@ There is a certain lag in the reporting of installed capacity, which is why 2015
 The next two map help us visualize the data. On the  below maps the solar PV capacity growth over the past 15 years. The base layer of the map shows the average energy price for electricity in that states over the same period of time. It is clear that high prices and PV capacity growth is correlated.
 
 Growth of Solar PV capacity 2000 - 2016
-
+[https://ugor03.cartodb.com/viz/da916dda-30fb-11e6-8a53-0e31c9be1b51/public_map](Growth of Solar vs Price)
 <iframe width="100%" height="520" frameborder="0" src="https://ugor03.cartodb.com/viz/da916dda-30fb-11e6-8a53-0e31c9be1b51/embed_map" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>
 
 Solar Power Density Map 2016
