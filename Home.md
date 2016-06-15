@@ -15,11 +15,11 @@ The next two map help us visualize the data. On the  below maps the solar PV cap
 
 Growth of Solar PV capacity 2000 - 2016
 
-`<iframe width="100%" height="520" frameborder="0" src="https://ugor03.cartodb.com/viz/da916dda-30fb-11e6-8a53-0e31c9be1b51/embed_map" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>`
+<iframe width="100%" height="520" frameborder="0" src="https://ugor03.cartodb.com/viz/da916dda-30fb-11e6-8a53-0e31c9be1b51/embed_map" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>
 
 Solar Power Density Map 2016
 
-`<iframe width="100%" height="520" frameborder="0" src="https://ugor03.cartodb.com/viz/2dd0aca2-3289-11e6-a380-0ecfd53eb7d3/embed_map" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>`
+<iframe width="100%" height="520" frameborder="0" src="https://ugor03.cartodb.com/viz/2dd0aca2-3289-11e6-a380-0ecfd53eb7d3/embed_map" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>
 
 A surprise factor is that the most robust solar markets are only marginally correlated with areas of the highest solar radiation in the USA - see the propensity of solar in states like New York, Connecticut and Illinois! Even more surprising - growth of solar in states with both low solar radiation and low utility prices - such as Montana, Wyoming, Idaho and Washington.
 
